@@ -1,0 +1,12 @@
+Visual Condition,Task Type,Time Taken (seconds),Ease of Use (1-5)
+"Contrast: High, Size: Medium, Brightness: 1.0",Identification,0,3.0
+"Contrast: Low, Size: Large, Brightness: 1.0",Target Hitting,1.1749,3.0
+"Contrast: High, Size: Medium, Brightness: 1.0",Target Hitting,1.3789,5
+"Contrast: High, Size: Medium, Brightness: 1.0",Target Hitting,0,5
+"Contrast: Low, Size: Medium, Brightness: 1.0",Identification,0,5
+"Contrast: High, Size: Medium, Brightness: 1.0",Identification,0,5
+"Contrast: Medium, Size: Medium, Brightness: 1.0",Identification,0,3
+"Contrast: Low, Size: Medium, Brightness: 1.0",Identification,0,2
+"Contrast: Low, Size: Medium, Brightness: 1.0",Identification,0,4
+"Contrast: Low, Size: Large, Brightness: 1.0",Identification,0,5
+"Contrast: Low, Size: Large, Brightness: 0.68",Target Hitting,8.4019,1
